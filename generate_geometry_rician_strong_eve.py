@@ -596,7 +596,7 @@ def verify_dataset_correlation(dataset_LU,dataset_Eve):
 
 if __name__ =='__main__':
 
-    number_train = 200000
+    number_train = 100000
     number_test = 10000
 
     with open('./config.yaml','r',encoding='utf-8') as f:
